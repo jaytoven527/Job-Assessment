@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap');
+
+
+.App {
+  text-align: center;
+  background-color: whitesmoke;
+ 
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-size: calc(10px + 2vmin);
+}
+
+article {
+  text-align: left;
+  padding-left: 0.5rem;
+  font-family: 'Raleway', sans-serif;
+  margin: 1rem;
+  height: 125px;
+  
+}
+
+figure {
+  border: thin solid black;
+  border-radius: 35px;
+  float: left; clear: left;
+margin: 1rem; }
+figure {
+  .dev & {
+    border: thick solid purple;
+   
+    background-color: white;
+  }
+}
+
+.student-name {
+  font-weight: bolder;
+  font-size: 1.75em;
+  padding: 0;
+  .dev  & {
+    border: thin solid green;
+  }
+}
+
+header {
+  font-size: .85rem;
+  margin-bottom: 0;
+  .title{font-weight: bold;}
+  .subtitle{font:.8em}
+}
+
+ul.students {
+  display: flexbox;
+  flex-direction: column;
+  --color:white;
+  height: 400px;
+  // width: 575px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  list-style-type: none;
+  width: 500px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  border: thick solid black;
+  border-radius: 10px;
+
+  @media screen and (max-width: 575px) {
+    // etc
+  }
+
+  li {
+  width: 575px;
+
+  display: list-item;
+  border-bottom: thin solid grey;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border-radius: 20px;
+}
+}
+
+.student {
+
+  &.dev, .dev & {
+    border: thick solid brown;
+    border-radius: 10px;
+  }
+
+  position: relative;
+
+  background: yellow;
+  margin: 0;
+  padding: 0;
+  box-shadow: 5px 20px 30px 50px rgba($color: #555, $alpha: .3);
+  box-shadow: inset 5px 2px 3px 5px rgba($color: #555, $alpha: .3);
+  // box-shadow: 50px 10px 10px 5px black;
+
+  &.prioritize-email {.email {background:orange;}}
+  // &.prioritize-firstName {.firstName {background:orange;}}
+  &.prioritize-email {
+    .email {
+      color: var(--color);
+    position:absolute;
+    // top: 0; right: 0;
+    left: -25%; right: -25%;
+    left: -50%; right: -50%;
+    left: 25%; right: 25%;
+  }}
+
+}
+
+
+
+.details {
+  list-style-type: none;
+  display: flex;
+  flex-flow: column;
+  font-size: .7rem;
+  margin-bottom: 0;
+  padding-left: 1rem;
+  > * {
+    display: block;
+    padding: 0;
+    margin: 5rem 0
+    dl, dt, dd{
+      display: inline-block;
+      margin: 0;
+      padding: 0;
+    }
+    dt {font-weight: bold;}
+  }
+
+  .dev & {
+    > * {
+      border : thin solid blue;
+    }
+    border: thin solid red;
+    background: lightcyan;
+  }
+}
